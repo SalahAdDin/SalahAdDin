@@ -60,11 +60,11 @@ Here are some ideas to get you started:
   <summary>:zap: Recent GitHub Activity</summary>
 
   <!--START_SECTION:activity-->
-1. 🎉 Merged PR [#32](https://github.com/Vicacha-Devs/medusa-plugins/pull/32) in [Vicacha-Devs/medusa-plugins](https://github.com/Vicacha-Devs/medusa-plugins)
-2. 💪 Opened PR [#32](https://github.com/Vicacha-Devs/medusa-plugins/pull/32) in [Vicacha-Devs/medusa-plugins](https://github.com/Vicacha-Devs/medusa-plugins)
-3. 🎉 Merged PR [#16](https://github.com/Vicacha-Devs/central-mosque-bogota/pull/16) in [Vicacha-Devs/central-mosque-bogota](https://github.com/Vicacha-Devs/central-mosque-bogota)
-4. 💪 Opened PR [#16](https://github.com/Vicacha-Devs/central-mosque-bogota/pull/16) in [Vicacha-Devs/central-mosque-bogota](https://github.com/Vicacha-Devs/central-mosque-bogota)
-5. 🎉 Merged PR [#44](https://github.com/Vicacha-Devs/astro-tiptap-blocks/pull/44) in [Vicacha-Devs/astro-tiptap-blocks](https://github.com/Vicacha-Devs/astro-tiptap-blocks)
+1. 🎉 Merged PR [#739](https://github.com/Sensinum/strapi-plugin-navigation/pull/739) in [Sensinum/strapi-plugin-navigation](https://github.com/Sensinum/strapi-plugin-navigation)
+2. 🎉 Merged PR [#41](https://github.com/Vicacha-Devs/medusa-plugins/pull/41) in [Vicacha-Devs/medusa-plugins](https://github.com/Vicacha-Devs/medusa-plugins)
+3. 💪 Opened PR [#41](https://github.com/Vicacha-Devs/medusa-plugins/pull/41) in [Vicacha-Devs/medusa-plugins](https://github.com/Vicacha-Devs/medusa-plugins)
+4. 🎉 Merged PR [#39](https://github.com/Vicacha-Devs/medusa-plugins/pull/39) in [Vicacha-Devs/medusa-plugins](https://github.com/Vicacha-Devs/medusa-plugins)
+5. 💪 Opened PR [#39](https://github.com/Vicacha-Devs/medusa-plugins/pull/39) in [Vicacha-Devs/medusa-plugins](https://github.com/Vicacha-Devs/medusa-plugins)
   <!--END_SECTION:activity-->
 </details>
 
