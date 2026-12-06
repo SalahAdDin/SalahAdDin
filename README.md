@@ -60,11 +60,11 @@ Here are some ideas to get you started:
   <summary>:zap: Recent GitHub Activity</summary>
 
   <!--START_SECTION:activity-->
-1. 🎉 Merged PR [#739](https://github.com/Sensinum/strapi-plugin-navigation/pull/739) in [Sensinum/strapi-plugin-navigation](https://github.com/Sensinum/strapi-plugin-navigation)
-2. 🎉 Merged PR [#41](https://github.com/Vicacha-Devs/medusa-plugins/pull/41) in [Vicacha-Devs/medusa-plugins](https://github.com/Vicacha-Devs/medusa-plugins)
-3. 💪 Opened PR [#41](https://github.com/Vicacha-Devs/medusa-plugins/pull/41) in [Vicacha-Devs/medusa-plugins](https://github.com/Vicacha-Devs/medusa-plugins)
-4. 🎉 Merged PR [#39](https://github.com/Vicacha-Devs/medusa-plugins/pull/39) in [Vicacha-Devs/medusa-plugins](https://github.com/Vicacha-Devs/medusa-plugins)
-5. 💪 Opened PR [#39](https://github.com/Vicacha-Devs/medusa-plugins/pull/39) in [Vicacha-Devs/medusa-plugins](https://github.com/Vicacha-Devs/medusa-plugins)
+1. 🔒 Closed issue [#280](https://github.com/starwind-ui/starwind-ui/issues/280) in [starwind-ui/starwind-ui](https://github.com/starwind-ui/starwind-ui)
+2. 🗣 Commented on [#280](https://github.com/starwind-ui/starwind-ui/issues/280#issuecomment-7452577063) in [starwind-ui/starwind-ui](https://github.com/starwind-ui/starwind-ui)
+3. 🎉 Merged PR [#739](https://github.com/Sensinum/strapi-plugin-navigation/pull/739) in [Sensinum/strapi-plugin-navigation](https://github.com/Sensinum/strapi-plugin-navigation)
+4. 🎉 Merged PR [#41](https://github.com/Vicacha-Devs/medusa-plugins/pull/41) in [Vicacha-Devs/medusa-plugins](https://github.com/Vicacha-Devs/medusa-plugins)
+5. 💪 Opened PR [#41](https://github.com/Vicacha-Devs/medusa-plugins/pull/41) in [Vicacha-Devs/medusa-plugins](https://github.com/Vicacha-Devs/medusa-plugins)
   <!--END_SECTION:activity-->
 </details>
 
