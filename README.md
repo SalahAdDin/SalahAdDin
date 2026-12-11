@@ -60,11 +60,11 @@ Here are some ideas to get you started:
   <summary>:zap: Recent GitHub Activity</summary>
 
   <!--START_SECTION:activity-->
-1. 🗣 Commented on [#8548](https://github.com/medusajs/medusa/issues/8548#issuecomment-7575078467) in [medusajs/medusa](https://github.com/medusajs/medusa)
-2. 🗣 Commented on [#98](https://github.com/devCluna/strapi-plugin-form-builder-cms/pull/98#issuecomment-7558765454) in [devCluna/strapi-plugin-form-builder-cms](https://github.com/devCluna/strapi-plugin-form-builder-cms)
-3. 🗣 Commented on [#28616](https://github.com/strapi/strapi/pull/28616#issuecomment-7489864187) in [strapi/strapi](https://github.com/strapi/strapi)
-4. 🎉 Merged PR [#6](https://github.com/Vicacha-Devs/central-mosque-bogota/pull/6) in [Vicacha-Devs/central-mosque-bogota](https://github.com/Vicacha-Devs/central-mosque-bogota)
-5. 🔒 Closed issue [#280](https://github.com/starwind-ui/starwind-ui/issues/280) in [starwind-ui/starwind-ui](https://github.com/starwind-ui/starwind-ui)
+1. 💪 Opened PR [#18](https://github.com/Vicacha-Devs/central-mosque-bogota/pull/18) in [Vicacha-Devs/central-mosque-bogota](https://github.com/Vicacha-Devs/central-mosque-bogota)
+2. 🗣 Commented on [#8548](https://github.com/medusajs/medusa/issues/8548#issuecomment-7575078467) in [medusajs/medusa](https://github.com/medusajs/medusa)
+3. 🗣 Commented on [#98](https://github.com/devCluna/strapi-plugin-form-builder-cms/pull/98#issuecomment-7558765454) in [devCluna/strapi-plugin-form-builder-cms](https://github.com/devCluna/strapi-plugin-form-builder-cms)
+4. 🗣 Commented on [#28616](https://github.com/strapi/strapi/pull/28616#issuecomment-7489864187) in [strapi/strapi](https://github.com/strapi/strapi)
+5. 🎉 Merged PR [#6](https://github.com/Vicacha-Devs/central-mosque-bogota/pull/6) in [Vicacha-Devs/central-mosque-bogota](https://github.com/Vicacha-Devs/central-mosque-bogota)
   <!--END_SECTION:activity-->
 </details>
 
