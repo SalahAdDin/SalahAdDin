@@ -60,11 +60,11 @@ Here are some ideas to get you started:
   <summary>:zap: Recent GitHub Activity</summary>
 
   <!--START_SECTION:activity-->
-1. 🗣 Commented on [#259](https://github.com/eslint-stylistic/eslint-stylistic/issues/259#issuecomment-7745251480) in [eslint-stylistic/eslint-stylistic](https://github.com/eslint-stylistic/eslint-stylistic)
-2. 🗣 Commented on [#34468](https://github.com/storybookjs/storybook/issues/34468#issuecomment-7745213748) in [storybookjs/storybook](https://github.com/storybookjs/storybook)
-3. 🎉 Merged PR [#44](https://github.com/Vicacha-Devs/medusa-plugins/pull/44) in [Vicacha-Devs/medusa-plugins](https://github.com/Vicacha-Devs/medusa-plugins)
-4. 💪 Opened PR [#44](https://github.com/Vicacha-Devs/medusa-plugins/pull/44) in [Vicacha-Devs/medusa-plugins](https://github.com/Vicacha-Devs/medusa-plugins)
-5. 🗣 Commented on [#1](https://github.com/Gedudo/OpenLogi/pull/1#issuecomment-7631357207) in [Gedudo/OpenLogi](https://github.com/Gedudo/OpenLogi)
+1. 🗣 Commented on [#16535](https://github.com/medusajs/medusa/issues/16535#issuecomment-7783408723) in [medusajs/medusa](https://github.com/medusajs/medusa)
+2. 🗣 Commented on [#17168](https://github.com/medusajs/medusa/issues/17168#issuecomment-7783400211) in [medusajs/medusa](https://github.com/medusajs/medusa)
+3. 🗣 Commented on [#16623](https://github.com/medusajs/medusa/issues/16623#issuecomment-7783392934) in [medusajs/medusa](https://github.com/medusajs/medusa)
+4. 🗣 Commented on [#16487](https://github.com/medusajs/medusa/issues/16487#issuecomment-7783354232) in [medusajs/medusa](https://github.com/medusajs/medusa)
+5. 🗣 Commented on [#18343](https://github.com/medusajs/medusa/issues/18343#issuecomment-7783295763) in [medusajs/medusa](https://github.com/medusajs/medusa)
   <!--END_SECTION:activity-->
 </details>
 
