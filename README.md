@@ -60,11 +60,11 @@ Here are some ideas to get you started:
   <summary>:zap: Recent GitHub Activity</summary>
 
   <!--START_SECTION:activity-->
-1. 🎉 Merged PR [#44](https://github.com/Vicacha-Devs/medusa-plugins/pull/44) in [Vicacha-Devs/medusa-plugins](https://github.com/Vicacha-Devs/medusa-plugins)
-2. 💪 Opened PR [#44](https://github.com/Vicacha-Devs/medusa-plugins/pull/44) in [Vicacha-Devs/medusa-plugins](https://github.com/Vicacha-Devs/medusa-plugins)
-3. 🗣 Commented on [#1](https://github.com/Gedudo/OpenLogi/pull/1#issuecomment-7631357207) in [Gedudo/OpenLogi](https://github.com/Gedudo/OpenLogi)
-4. 🗣 Commented on [#392](https://github.com/AprilNEA/OpenLogi/issues/392#issuecomment-7631338441) in [AprilNEA/OpenLogi](https://github.com/AprilNEA/OpenLogi)
-5. 🗣 Commented on [#8548](https://github.com/medusajs/medusa/issues/8548#issuecomment-7575078467) in [medusajs/medusa](https://github.com/medusajs/medusa)
+1. 🗣 Commented on [#259](https://github.com/eslint-stylistic/eslint-stylistic/issues/259#issuecomment-7745251480) in [eslint-stylistic/eslint-stylistic](https://github.com/eslint-stylistic/eslint-stylistic)
+2. 🗣 Commented on [#34468](https://github.com/storybookjs/storybook/issues/34468#issuecomment-7745213748) in [storybookjs/storybook](https://github.com/storybookjs/storybook)
+3. 🎉 Merged PR [#44](https://github.com/Vicacha-Devs/medusa-plugins/pull/44) in [Vicacha-Devs/medusa-plugins](https://github.com/Vicacha-Devs/medusa-plugins)
+4. 💪 Opened PR [#44](https://github.com/Vicacha-Devs/medusa-plugins/pull/44) in [Vicacha-Devs/medusa-plugins](https://github.com/Vicacha-Devs/medusa-plugins)
+5. 🗣 Commented on [#1](https://github.com/Gedudo/OpenLogi/pull/1#issuecomment-7631357207) in [Gedudo/OpenLogi](https://github.com/Gedudo/OpenLogi)
   <!--END_SECTION:activity-->
 </details>
 
