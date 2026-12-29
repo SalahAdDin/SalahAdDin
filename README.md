@@ -60,11 +60,11 @@ Here are some ideas to get you started:
   <summary>:zap: Recent GitHub Activity</summary>
 
   <!--START_SECTION:activity-->
-1. 🗣 Commented on [#17219](https://github.com/medusajs/medusa/pull/17219#issuecomment-8171790868) in [medusajs/medusa](https://github.com/medusajs/medusa)
-2. 🗣 Commented on [#18487](https://github.com/medusajs/medusa/pull/18487#issuecomment-7968110658) in [medusajs/medusa](https://github.com/medusajs/medusa)
-3. 💪 Opened PR [#18487](https://github.com/medusajs/medusa/pull/18487) in [medusajs/medusa](https://github.com/medusajs/medusa)
-4. 🗣 Commented on [#29046](https://github.com/react/react/pull/29046#issuecomment-7931191656) in [react/react](https://github.com/react/react)
-5. 🗣 Commented on [#29045](https://github.com/react/react/issues/29045#issuecomment-7931060861) in [react/react](https://github.com/react/react)
+1. 🗣 Commented on [#16623](https://github.com/medusajs/medusa/issues/16623#issuecomment-8195316065) in [medusajs/medusa](https://github.com/medusajs/medusa)
+2. 🗣 Commented on [#18487](https://github.com/medusajs/medusa/pull/18487#issuecomment-8195139031) in [medusajs/medusa](https://github.com/medusajs/medusa)
+3. 🎉 Merged PR [#18487](https://github.com/medusajs/medusa/pull/18487) in [medusajs/medusa](https://github.com/medusajs/medusa)
+4. 🗣 Commented on [#17219](https://github.com/medusajs/medusa/pull/17219#issuecomment-8171790868) in [medusajs/medusa](https://github.com/medusajs/medusa)
+5. 🗣 Commented on [#18487](https://github.com/medusajs/medusa/pull/18487#issuecomment-7968110658) in [medusajs/medusa](https://github.com/medusajs/medusa)
   <!--END_SECTION:activity-->
 </details>
 
