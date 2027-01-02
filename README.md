@@ -60,11 +60,11 @@ Here are some ideas to get you started:
   <summary>:zap: Recent GitHub Activity</summary>
 
   <!--START_SECTION:activity-->
-1. 🗣 Commented on [#16623](https://github.com/medusajs/medusa/issues/16623#issuecomment-8195316065) in [medusajs/medusa](https://github.com/medusajs/medusa)
-2. 🗣 Commented on [#18487](https://github.com/medusajs/medusa/pull/18487#issuecomment-8195139031) in [medusajs/medusa](https://github.com/medusajs/medusa)
-3. 🎉 Merged PR [#18487](https://github.com/medusajs/medusa/pull/18487) in [medusajs/medusa](https://github.com/medusajs/medusa)
-4. 🗣 Commented on [#17219](https://github.com/medusajs/medusa/pull/17219#issuecomment-8171790868) in [medusajs/medusa](https://github.com/medusajs/medusa)
-5. 🗣 Commented on [#18487](https://github.com/medusajs/medusa/pull/18487#issuecomment-7968110658) in [medusajs/medusa](https://github.com/medusajs/medusa)
+1. 💪 Opened PR [#46](https://github.com/Vicacha-Devs/medusa-plugins/pull/46) in [Vicacha-Devs/medusa-plugins](https://github.com/Vicacha-Devs/medusa-plugins)
+2. 🗣 Commented on [#1](https://github.com/hollowpoint-io/medusa-plugin-media-library/pull/1#issuecomment-8298647141) in [hollowpoint-io/medusa-plugin-media-library](https://github.com/hollowpoint-io/medusa-plugin-media-library)
+3. 🗣 Commented on [#29559](https://github.com/microsoft/playwright/issues/29559#issuecomment-8296157970) in [microsoft/playwright](https://github.com/microsoft/playwright)
+4. 🗣 Commented on [#16623](https://github.com/medusajs/medusa/issues/16623#issuecomment-8195316065) in [medusajs/medusa](https://github.com/medusajs/medusa)
+5. 🗣 Commented on [#18487](https://github.com/medusajs/medusa/pull/18487#issuecomment-8195139031) in [medusajs/medusa](https://github.com/medusajs/medusa)
   <!--END_SECTION:activity-->
 </details>
 
